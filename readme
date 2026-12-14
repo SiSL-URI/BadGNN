@@ -13,7 +13,7 @@
 Official PyTorch implementation of **BadGNN**, a multi-target graph backdoor attack where a single learnable trigger generator can redirect a poisoned input to any attacker-chosen class, for both node and graph classification.
 
 <p align="center">
-  <img src="assets/overview.png" alt="BadGNN overview" width="90%">
+  <img src="overview.png" alt="BadGNN overview" width="90%">
 </p>
 
 ## Requirements
