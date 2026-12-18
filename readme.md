@@ -66,10 +66,10 @@ python evaluate.py   # evaluate
 ## Citation
 
 ```bibtex
-@inproceedings{khan2027badgnn,
-  title     = {BadGNN: Multi-Class, Adaptive and Learnable Graph Backdoor Attack},
-  author    = {Khan, Md Nabi Newaz and Bi, Yu},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
+@article{khan2026badgnn,
+  title={BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack},
+  author={Khan, Md Nabi Newaz and Bi, Yu},
+  journal={arXiv preprint arXiv:2612.11681},
+  year={2026}
 }
 ```
