@@ -6,7 +6,7 @@
 
 **AAAI 2027**
 
-[[Paper](https://arxiv.org/abs/2612.11681](PAPER_LINK)
+[![Paper](https://arxiv.org/abs/2612.11681](PAPER_LINK)
 
 </div>
 
