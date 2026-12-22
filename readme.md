@@ -11,7 +11,7 @@
 
 </div>
 
-This is the official implementation of the paper accepted in the main technical track AAAI 2027 **BadGNN**, .
+This is the official implementation of **BadGNN** which is accepted in the main technical track of AAAI 2027 .
 
 <p align="center">
   <img src="overview.png" alt="BadGNN overview" width="95%">
