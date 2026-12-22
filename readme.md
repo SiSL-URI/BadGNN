@@ -6,7 +6,7 @@
 
 **AAAI 2027**
 
-[![Paper](https://arxiv.org/abs/2612.11681](PAPER_LINK)
+[[Paper](https://arxiv.org/abs/2612.11681](PAPER_LINK)
 
 </div>
 
@@ -15,6 +15,9 @@ Official PyTorch implementation of **BadGNN**, a multi-target graph backdoor att
 <p align="center">
   <img src="overview.png" alt="BadGNN overview" width="90%">
 </p>
+
+## Abstract
+Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified backdoor attack framework for both node and graph classification that operates exclusively through learnable node-feature perturbations, leaving topology intact. The core of BadGNN is a novel multi-class conditional (MCC) trigger generator that combines class-conditional auxiliary graph augmentation with a graph encoder–decoder model, enabling the generation of target-aware and neighboring-context adaptive backdoor triggers across variable-sized graph structures. To further improve attack stealthiness and robustness, we design a gradient-based adaptive mask generator that selects the most attack-effective features while preserving local neighborhood similarity. Comprehensive experiments spanning eleven benchmark datasets, three victim GNN models and multiple defense pipelines demonstrate that BadGNN delivers state-of-the-art performance across diverse settings.
 
 ## Requirements
 
@@ -29,7 +32,6 @@ pip install -r requirements.txt
 ```
 ├── node_classification/     # Cora, CiteSeer, PubMed, Facebook, Flickr, Deezer Europe, ogbn-arxiv
 ├── graph_classification/    # graph classification attack and evaluation
-├── assets/                  # figures
 └── requirements.txt
 ```
 
