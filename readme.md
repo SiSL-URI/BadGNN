@@ -6,11 +6,12 @@
 
 **AAAI 2027**
 
-[![Paper](https://arxiv.org/abs/2612.11681](PAPER_LINK)
+[![Paper](https://img.shields.io/badge/arXiv-2612.11681-b31b1b.svg)](https://arxiv.org/abs/2612.11681)
+
 
 </div>
 
-Official PyTorch implementation of **BadGNN**, a multi-target graph backdoor attack where a single learnable trigger generator can redirect a poisoned input to any attacker-chosen class, for both node and graph classification.
+This is the official implementation of the paper accepted in the main technical track AAAI 2027 **BadGNN**, .
 
 <p align="center">
   <img src="overview.png" alt="BadGNN overview" width="90%">
