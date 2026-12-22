@@ -14,7 +14,7 @@
 This is the official implementation of the paper accepted in the main technical track AAAI 2027 **BadGNN**, .
 
 <p align="center">
-  <img src="overview.png" alt="BadGNN overview" width="90%">
+  <img src="overview.png" alt="BadGNN overview" width="95%">
 </p>
 
 ## Abstract
